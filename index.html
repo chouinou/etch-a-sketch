@@ -3,6 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+
     <title>Etch-a-sketch</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -12,16 +17,24 @@
     </div>
     <div class="display">
         <div class = "btn-row">
-                <button class="btn" id="size-16"> Size = 16</button>
-                <button class="btn" id="size-32"> Size = 32</button>
-                <button class="btn" id="size-64"> Size = 64</button>
-
-                <button class="btn" id="color-black"> Color = black </button>
-                <button class="btn" id="random-color"> Color = random</button>
+            <div class="btn-title">
+                <p>Grid size</p>
+                <button class="btn" id="size-16"> 16 * 16</button>
+                <button class="btn" id="size-32"> 32 * 32</button>
+                <button class="btn" id="size-64"> 64 * 64</button>
+            </div>
+            <div class="btn-title">
+                <p>Color mode</p>
+                <button class="btn" id="color-black"> Black </button>
+                <button class="btn" id="color-random"> Random color</button>
+                <button class="btn" id="color-rainbow"> Rainbow</button>
+            </div>
+            <div class="btn-title">
+                <p>Mistake ?</p>
                 <button class="btn" id="color-eraser"> Eraser </button>
-
                 <button class="btn" id="clear-button"> Clear </button>
             </div>
+        </div>
 
         <div class="grid-container">
             <div class="grid" id="grid"></div>

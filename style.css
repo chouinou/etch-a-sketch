@@ -6,38 +6,50 @@
 }
 
 h1, p {
-    color:var(--text)
+    color:var(--text) ;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Epilogue';
+}
+
+p {
+    font-family: 'Libre Baskerville';
 }
 
 body {
     background-color:var(--body_background);
 }
 
+button {
+    display: block;
+    cursor: pointer;
+    background-color:var(--button) ;
+    color: var(--text);
+    width: 90px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    font-size: 23 px;
+    color: var(--text);
+    margin: auto;
+    margin-bottom: 15px;
+}
+
 .header {
     margin-top: 30px;
     font-size: 40px;
-    text-align: center;
-}
-
-button {
-  display: block;
-  cursor: pointer;
-  background-color:var(--button) ;
-  width: 90px;
-  height: 40px;
-  border: none;
-  border-radius: 10px;
-  font-size: 23 px;
-  font-weight: 600;
-  color: var(--text);
-  margin: auto;
-  margin-bottom: 15px;
 }
 
 .display {
     display: flex;
     justify-content: center;
     gap: 40px;
+}
+
+.btn-title {
+    font-weight: 600;
 }
 
 .grid-container {
@@ -64,6 +76,7 @@ button {
 .grid-element {
     background-color: white;
     border: 1px, solid, lightgrey;
+    user-select: none /* avoid object grab during drawing */
 }
 
 .btn-row {
@@ -72,8 +85,12 @@ button {
     justify-content: space-evenly ;
     background-color: var(--container_background);
     border-radius: 20px;
-    padding: 30px;
+    padding-top: 0px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 60px;
     width : 100px;
+    height : 540px;
 }
 
 /* footer */
