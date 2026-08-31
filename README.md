@@ -1,6 +1,6 @@
 # etch-a-sketch
 
-Browser version of the good ol' [etch-a-sketch](https://en.wikipedia.org/wiki/Etch_A_Sketch) !
+Browser version of the good ol' [etch-a-sketch](https://en.wikipedia.org/wiki/Etch_A_Sketch) from the [Odin Project](https://www.theodinproject.com/lessons/foundations-etch-a-sketch)'s curriculum !
 
 ![Alt text](./img/final.png?raw=true "Final view of the project")
 
