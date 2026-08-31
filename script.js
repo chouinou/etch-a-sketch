@@ -30,7 +30,7 @@ function createGrid() {
         // squareSize - 2 for 1px margin compensation
         gridElement.style.width = (squareSize - 2) + "px" ;
         gridElement.style.height = (squareSize - 2 ) + "px" ;
-        gridElement.addEventListener('mousedown', drawColor) ;
+        gridElement.addEventListener('mouseoverg', drawColor) ;
         grid.appendChild(gridElement) ;
     }
 }
