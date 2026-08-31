@@ -1,0 +1,97 @@
+:root {
+    --body_background: #70ccc7;
+    --container_background: rgb(93, 183, 235) ;
+    --button: #0f8a9b;
+    --text: #ffffff;
+}
+
+h1, p {
+    color:var(--text)
+}
+
+body {
+    background-color:var(--body_background);
+}
+
+.header {
+    margin-top: 30px;
+    font-size: 40px;
+    text-align: center;
+}
+
+button {
+  display: block;
+  cursor: pointer;
+  background-color:var(--button) ;
+  width: 90px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  font-size: 23 px;
+  font-weight: 600;
+  color: var(--text);
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+.display {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.grid-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around ;
+    align-items: center;
+    background-color : var(--container_background) ;
+    border-radius: 10px;
+    height: 600px;
+    width: 600px;
+
+}
+
+.grid {
+    display: flex ;
+    flex-wrap: wrap;
+    height: 550px;
+    width: 550px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.grid-element {
+    background-color: white;
+    border: 1px, solid, lightgrey;
+}
+
+.btn-row {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly ;
+    background-color: var(--container_background);
+    border-radius: 20px;
+    padding: 30px;
+    width : 100px;
+}
+
+/* footer */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.github-logo {
+  display: block;
+  max-width: 28px;
+  max-height: 28px;
+}
