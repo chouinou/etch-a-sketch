@@ -12,6 +12,7 @@ h1, p {
 
 h1 {
     font-family: 'Epilogue';
+    font-size: 40px
 }
 
 p {
@@ -39,7 +40,6 @@ button {
 
 .header {
     margin-top: 30px;
-    font-size: 40px;
 }
 
 .display {
